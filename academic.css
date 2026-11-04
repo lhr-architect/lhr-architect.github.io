@@ -179,6 +179,10 @@ summary:focus-visible { outline: 2px solid #111; outline-offset: 4px; }
 .profile-cta .meta { margin: 0 0 10px; font-size: 10px; }
 .profile-cta p { margin: 0; font-size: 15px; line-height: 1.8; color: #111; }
 .profile-cta .text-links { margin-top: 18px; }
+.phd-plan { margin-top: 18px; }
+.phd-plan p + p { margin-top: 8px; }
+.phd-plan p:not(.about-lead) { color: #444; font-size: 14px; }
+.phd-plan .text-link { display: inline-block; margin-top: 10px; }
 .more-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin: 12px 0 92px; }
 .more-hero-copy h1 { font-size: clamp(56px,6.8vw,92px); font-weight: 500; letter-spacing: -.065em; line-height: .98; margin: 0; }
 .more-hero-copy .kicker { margin-bottom: 30px; }
