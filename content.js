@@ -395,11 +395,9 @@ window.PROFILE = {
     "figureCaption": "Research roadmap",
     "aboutLead": "I hope to understand how people and cities shape one another.",
     "phdPlan": {
-      "title": "What I want to study in my PhD: rebuilding daily life",
+      "title": "PhD research interest: rebuilding daily life",
       "paras": [
-        "How do people’s daily mobility patterns evolve after their residence or activity environment changes? Moving house, relocating to another city, displacement after a disaster, a pandemic or urban renewal can all break familiar routines.",
-        "I want to understand which mobility regularities travel with the person and which are tied to people’s bonds with places; how long rebuilding takes, in what order, and what sets its pace; and how individual rebuilding adds up to recovery at the city scale.",
-        "I plan to treat these anchor changes as perturbation experiments, separating the parts of daily mobility that come from personal traits, place memory and the environment. This can deepen our understanding of how human mobility works and answer a design question: what kinds of environments help people regain their daily lives."
+        "How do people’s daily mobility patterns evolve after their residence or activity environment changes? I want to understand which regularities travel with the person, which are tied to people’s bonds with places, and which reflect the influence of space on people."
       ],
       "more": "Read the research plan"
     }
@@ -800,11 +798,9 @@ window.PROFILE = {
     "figureCaption": "研究路线图",
     "aboutLead": "我希望理解人和城市如何相互塑造。",
     "phdPlan": {
-      "title": "博士期间想研究的问题：日常的重建",
+      "title": "博士研究兴趣：日常的重建",
       "paras": [
-        "居住地或活动环境变化后，人们的日常移动模式如何演变？搬家、跨城、灾后流离，乃至疫情和城市更新，都会打断熟悉的日常。",
-        "我想弄清楚：哪些移动规律随人携带，哪些依附于人与地方的联系；重建要多久、按什么顺序、快慢取决于什么；个人的重建又怎样汇总为城市层面的恢复。",
-        "我计划把这些锚点变化当作扰动实验，区分日常移动中来自个人特质、人地记忆和环境的部分。这既帮助理解人类移动的机制，也能回答一个设计问题：什么样的环境，能让人更好地重拾日常。"
+        "居住地或活动环境变化后，人们的日常移动模式如何演变？我想弄清哪些移动规律随人携带，哪些依附于人与地方的联系，哪些是空间对人的影响。"
       ],
       "more": "查看研究计划"
     }
