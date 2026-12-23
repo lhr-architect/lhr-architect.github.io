@@ -179,7 +179,7 @@ window.PROFILE = {
         "Looking ahead, I would like to connect mobility inference with spatial needs, public-resource accessibility and urban resilience. These are future interests rather than completed lines of work."
       ]
     ],
-    "notesLead": "Short reflections from my research experience.",
+    "notesLead": "Short reflections from my design and community work.",
     "moreTitle": "More about me",
     "moreLead": "Architecture, game development, swimming and underwater rugby.",
     "more": [
@@ -226,7 +226,7 @@ window.PROFILE = {
         {
           "core": "Belonging",
           "note": "My role is inside the circle. Community members’ roles are outside.",
-        "noteSmall": "Lines marked → are my role. The rest is the community’s.",
+          "noteSmall": "Lines marked → are my role. The rest is the community’s.",
           "nodes": [
             [
               "Voice",
@@ -254,59 +254,6 @@ window.PROFILE = {
             ]
           ]
         }
-      ],
-      [
-        "cities",
-        "Architecture & cities",
-        "Moving from the experience of a place to the relationships of a city.",
-        [
-          [
-            "From places to cities",
-            "Architectural training taught me to work with material, scale and the experience of a place. I became interested in extending that perspective to the larger scale of cities: how activities connect places, how spatial differences arise, and how individual actions become urban patterns."
-          ],
-          [
-            "Conditions and use",
-            "A designed space and the way it is actually used are related, but they are different observations. The Shanghai village study reminded me to distinguish territorial attributes from a place’s role in a mobility network. I want to understand their relationship without assuming that one fully describes the other."
-          ],
-          [
-            "Knowledge that can be used",
-            "I am interested in research that helps explain cities and can also inform decisions in planning, design and governance. This is an aspiration for future work; I am still working out how to connect the inference problems I study with specific urban applications."
-          ]
-        ]
-      ],
-      [
-        "regularities",
-        "Human mobility regularities",
-        "What a recurring pattern can—and cannot—tell us about a city.",
-        [
-          [
-            "A useful window",
-            "I see human mobility as one window into the city as a complex system. Movements reveal connections between locations and the organisation of activities across space. They do not by themselves capture every aspect of city life."
-          ],
-          [
-            "Description and inference",
-            "My current OD work measures and compares empirical mobility regularities across cities. A pattern that describes observed data does not automatically identify missing flows. I am exploring which structures can provide additional information, at what scale, and in what mathematical role."
-          ],
-          [
-            "Transfer needs testing",
-            "Cross-city or cross-scale similarities are useful starting points, but their parameters and applicability need to be examined. I would like to distinguish a transferable structure from quantities that need local calibration, rather than assume that a regularity can be copied unchanged."
-          ]
-        ]
-      ],
-      [
-        "inference",
-        "Incomplete observations & credible inference",
-        "Independent information, simple baselines and the value of negative results.",
-        [
-          [
-            "Related information is not always identifying information",
-            "In the Noto OD task, I considered mobility regularities and disaster information as clues to the missing period. A useful clue must do more than relate to the phenomenon: it must help distinguish among otherwise plausible reconstructions. I now try to ask what independent information each proposed input actually adds."
-          ],
-          [
-            "A plausible model still needs a meaningful baseline",
-            "Expanding the Noto pseudo-gap evaluation to 135 sliding windows led me to withdraw a complex recovery curve that had looked promising. That experience made me more attentive to whether evaluation covers the intended use case, and whether additional model complexity delivers stable improvement."
-          ]
-        ]
       ]
     ],
     "homeInterests": "Research interests",
@@ -632,7 +579,7 @@ window.PROFILE = {
         "未来希望将移动推断与空间需求、公共资源可达性和城市韧性等问题联系起来。这些是希望进一步探索的方向，尚不是已经完成的研究。"
       ]
     ],
-    "notesLead": "从具体研究经历出发，记录一些仍在形成中的认识。",
+    "notesLead": "从设计与社区实践出发，记录一些仍在形成中的认识。",
     "moreTitle": "More about me",
     "moreLead": "建筑设计、游戏开发，以及游泳与水下橄榄球。",
     "more": [
@@ -679,7 +626,7 @@ window.PROFILE = {
         {
           "core": "归属感",
           "note": "圆圈内是我的角色，圆圈外是社区成员的角色。",
-        "noteSmall": "标 → 的是我的角色，其余是社区成员的角色。",
+          "noteSmall": "标 → 的是我的角色，其余是社区成员的角色。",
           "nodes": [
             [
               "表达",
@@ -707,59 +654,6 @@ window.PROFILE = {
             ]
           ]
         }
-      ],
-      [
-        "cities",
-        "对于建筑与城市",
-        "从具体场所的体验，走向城市尺度的联系。",
-        [
-          [
-            "从场所走向城市",
-            "建筑学训练让我理解材料、尺度与场所体验。我逐渐希望将这一视角延伸到城市尺度：活动如何连接场所，空间差异如何形成，个体行动如何汇聚成城市中的模式。"
-          ],
-          [
-            "条件与使用",
-            "一个空间如何被设计，与它实际如何被使用，彼此相关，却是两种不同的观察。上海村庄研究也提醒我，将地域属性和村庄在移动网络中承担的角色区分开来。我希望理解两者的关系，而不预设其中一种能够完整描述另一种。"
-          ],
-          [
-            "能够被使用的知识",
-            "我关注研究如何在解释城市的同时，为规划、设计和治理提供可使用的认识。这是对未来工作的期待；如何将当前的推断问题与具体城市应用联系起来，仍需要进一步探索。"
-          ]
-        ]
-      ],
-      [
-        "regularities",
-        "人类移动的规律",
-        "反复出现的模式，能够告诉我们什么，又不能告诉我们什么？",
-        [
-          [
-            "认识城市的窗口",
-            "我把人类移动视为认识城市这个复杂系统的一个窗口。移动揭示地点之间的联系，以及活动在空间中的组织，但它本身并不能涵盖城市生活的全部。"
-          ],
-          [
-            "从描述到推断",
-            "当前 OD 工作测量和比较不同城市中的经验规律。能够描述已观测数据的模式，不会自动识别缺失流量。我正在探索哪些结构能够增加有效信息、适用于什么尺度，以及应以什么数学形式进入估计。"
-          ],
-          [
-            "迁移需要检验",
-            "跨城市或跨尺度的相似性，是有价值的起点，但参数和适用范围仍需检验。我希望区分能够迁移的结构与需要本地标定的量，而不是默认一条规律可以原样复制。"
-          ]
-        ]
-      ],
-      [
-        "inference",
-        "不完整观测与可信推断",
-        "关于独立信息、简单基准，以及负结果的价值。",
-        [
-          [
-            "相关的信息，不一定能识别缺失状态",
-            "在能登 OD 补全中，我尝试将移动规律和灾情资料作为缺失时段的线索。但一项信息与现象相关，并不意味着它能区分多个可能的恢复结果。现在，我更倾向于先问：这项信息相对于已有观测，究竟增加了什么？"
-          ],
-          [
-            "合理的模型，也需要有意义的基准",
-            "在将能登任务的验证扩大为 135 个滑动伪缺口后，我撤回了原先看似合理的复杂恢复曲线。这段经历让我更关注：验证是否覆盖了模型真正要使用的情境，以及增加复杂性是否带来了稳定改善。"
-          ]
-        ]
       ]
     ],
     "homeInterests": "研究兴趣",

@@ -8,11 +8,13 @@
 .log-project-cover img { display:block; width:100%; height:auto; }
 .log-head { flex-wrap:wrap; }
 
-/* Construction log only: centred column below the back link. */
+/* Construction log only: full page width below the back link. */
 #top { gap: 24px; }
-.archive-section { width: 100%; max-width: 1100px; margin: 0 auto; }
+.archive-section { width: 100%; }
 .log-cover { margin: 0 0 56px; }
 .log-cover img { display: block; width: 100%; height: auto; }
 /* Keep each card to its column: a stretched row must not widen the 3:2 image box. */
 .log-group { grid-template-columns: minmax(0,1fr); align-content: start; }
 .log-head h3 { flex: 1; }
+/* Card pictures are shown whole and start at the same left and top edge as the text and their neighbours. */
+.archive-item.stack-item img { object-position: left top; }

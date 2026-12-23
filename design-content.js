@@ -46,9 +46,9 @@ window.DESIGN_PROJECTS = {
         "en": "My first built project, a house for a friend’s family in Guizhou, with terraces, curves, a vegetable plot, and room for half the village to play mahjong."
       },
       "hero": {
-        "src": "assets/personal/portfolio/p12_1.jpg",
-        "en": "The finished house against terraced cornfields, Bijie, Guizhou, October 2026",
-        "zh": "建成后的住宅，背后是玉米梯田，贵州毕节，2026 年 10 月"
+        "src": "assets/personal/bijie/23.webp",
+        "en": "The finished house, Bijie, Guizhou, October 2026",
+        "zh": "建成后的住宅，贵州毕节，2026 年 10 月"
       },
       "body": {
         "zh": [
@@ -64,7 +64,6 @@ window.DESIGN_PROJECTS = {
       },
       "rows": [
         {
-          "cols": "plan",
           "items": [
             {
               "src": "assets/personal/portfolio/p13_2.jpg",
@@ -75,7 +74,11 @@ window.DESIGN_PROJECTS = {
               "src": "assets/personal/portfolio/p13_1.jpg",
               "en": "Rendering: the curved front façade, second-floor balcony and living room below",
               "zh": "效果图：正立面的曲线、二层阳台和一层客厅"
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "src": "assets/personal/portfolio/p13_3.jpg",
               "en": "Rendering: the top-floor terrace, with seating, a dining table and planters",
@@ -89,10 +92,9 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 1,
           "items": [
             {
-              "src": "assets/personal/portfolio/p13_5.jpg",
+              "src": "assets/personal/bijie/13.webp",
               "en": "Inside the house during the engagement banquet, October 2026",
               "zh": "订婚宴期间的室内，2026 年 10 月"
             }
@@ -226,7 +228,7 @@ window.DESIGN_PROJECTS = {
         "en": "A garden outside Shandong University’s counseling center, built, planted and tended by student volunteers through hands-on workshops."
       },
       "hero": {
-        "src": "assets/personal/portfolio/p06_1.jpg",
+        "src": "assets/personal/portfolio/site-image7.jpg",
         "en": "The garden in use: arched trellis, brick spiral bed, insect hotel and planters",
         "zh": "建成后的花园：拱形花架、砖砌螺旋花坛、昆虫旅馆和种植箱"
       },
@@ -242,7 +244,6 @@ window.DESIGN_PROJECTS = {
       },
       "rows": [
         {
-          "cols": 1,
           "items": [
             {
               "src": "assets/personal/portfolio/p07_1.jpg",
@@ -252,11 +253,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 2,
-          "text": {
-            "zh": "四张照片分别是花园的设计、分阶段的建造、生态种植和日常照料。方案确定后，项目团队带着志愿者开展了一系列动手工作坊：平整土地，铺设小路，用红砖围出菜畦，制作木种植箱和木平台，然后种植，并长期照料这座花园。",
-            "en": "The four photos show the garden’s design, phased construction, ecological planting, and day-to-day care. After finalizing the design, the project team led a series of hands-on workshops where volunteers prepared the ground, laid paths, edged planting beds with red bricks, and built wooden planters and platforms before planting and caring for the garden over time."
-          },
           "items": [
             {
               "src": "assets/personal/portfolio/p07_3.jpg",
@@ -267,7 +263,15 @@ window.DESIGN_PROJECTS = {
               "src": "assets/personal/portfolio/p07_2.jpg",
               "en": "Wooden planters, brick-edged beds, a log-filled gabion bench and an insect hotel in place",
               "zh": "搭建好的木种植箱、砖砌菜畦、木段石笼坐凳和昆虫旅馆"
-            },
+            }
+          ],
+          "text": {
+            "zh": "四张照片分别是花园的设计、分阶段的建造、生态种植和日常照料。方案确定后，项目团队带着志愿者开展了一系列动手工作坊：平整土地，铺设小路，用红砖围出菜畦，制作木种植箱和木平台，然后种植，并长期照料这座花园。",
+            "en": "The four photos show the garden’s design, phased construction, ecological planting, and day-to-day care. After finalizing the design, the project team led a series of hands-on workshops where volunteers prepared the ground, laid paths, edged planting beds with red bricks, and built wooden planters and platforms before planting and caring for the garden over time."
+          }
+        },
+        {
+          "items": [
             {
               "src": "assets/personal/portfolio/p07_4.jpg",
               "en": "Volunteers assembling wooden planters in groups, with new red-brick beds at right",
@@ -281,7 +285,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 3,
           "items": [
             {
               "src": "assets/personal/portfolio/site-image9.jpg",
@@ -292,17 +295,16 @@ window.DESIGN_PROJECTS = {
               "src": "assets/personal/portfolio/site-image10.jpg",
               "en": "Two volunteers sieving soil together",
               "zh": "两名志愿者一起筛土"
-            },
-            {
-              "src": "assets/personal/portfolio/site-image8.jpg",
-              "en": "Red-brick beds and a gravel path before planting",
-              "zh": "种植前的红砖菜畦与碎石小路"
             }
           ]
         },
         {
-          "cols": 1,
           "items": [
+            {
+              "src": "assets/personal/portfolio/site-image8.jpg",
+              "en": "Red-brick beds and a gravel path before planting",
+              "zh": "种植前的红砖菜畦与碎石小路"
+            },
             {
               "src": "assets/personal/portfolio/p26_1.jpg",
               "en": "",
@@ -356,7 +358,12 @@ window.DESIGN_PROJECTS = {
       "hero": {
         "src": "assets/personal/portfolio/p14_1.jpg",
         "en": "The built timber pergola, with cut-out lettering and perforated panels set between the posts",
-        "zh": "建成后的木廊架，柱间嵌着镂空字板和冲孔板"
+        "zh": "建成后的木廊架，柱间嵌着镂空字板和冲孔板",
+        "pair": {
+          "src": "assets/personal/portfolio/p29_1.jpg",
+          "en": "",
+          "zh": ""
+        }
       },
       "body": {
         "zh": [
@@ -372,7 +379,6 @@ window.DESIGN_PROJECTS = {
       },
       "rows": [
         {
-          "cols": "plan",
           "items": [
             {
               "src": "assets/personal/portfolio/p15_1.jpg",
@@ -383,7 +389,11 @@ window.DESIGN_PROJECTS = {
               "src": "assets/personal/portfolio/p15_2.jpg",
               "en": "Rendering: the pergola seen from the street",
               "zh": "效果图：从路边看廊架"
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "src": "assets/personal/portfolio/p15_3.jpg",
               "en": "Rendering: aerial view of the pergola around a planted court with curved benches",
@@ -397,7 +407,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 1,
           "items": [
             {
               "src": "assets/personal/portfolio/p15_5.jpg",
@@ -407,7 +416,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 2,
           "items": [
             {
               "src": "assets/personal/portfolio/site-image11.jpg",
@@ -418,16 +426,6 @@ window.DESIGN_PROJECTS = {
               "src": "assets/personal/plaza/1.jpg",
               "en": "Handwritten calligraphy and a joke “good news” poster on an infill panel, with a student in a graduation gown beside it",
               "zh": "填充板上贴着手写的书法和玩笑“喜报”，旁边站着一位穿学位服的同学"
-            }
-          ]
-        },
-        {
-          "cols": 1,
-          "items": [
-            {
-              "src": "assets/personal/portfolio/p29_1.jpg",
-              "en": "",
-              "zh": ""
             }
           ]
         }
@@ -470,7 +468,7 @@ window.DESIGN_PROJECTS = {
         "en": "A once fenced-off strip of green space in a Peking University staff housing community, built into a garden by schoolchildren, university students and older residents, and still cared for by local seniors."
       },
       "hero": {
-        "src": "assets/personal/portfolio/p10_1.jpg",
+        "src": "assets/personal/portfolio/site-image12.jpg",
         "en": "The finished garden: two residents on the new brick path, with freshly planted flowers on both sides",
         "zh": "建成后的花园：两位居民站在新铺的小路上，两侧是刚种下的花"
       },
@@ -486,7 +484,6 @@ window.DESIGN_PROJECTS = {
       },
       "rows": [
         {
-          "cols": 1,
           "items": [
             {
               "src": "assets/personal/portfolio/p11_1.jpg",
@@ -496,7 +493,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 2,
           "items": [
             {
               "src": "assets/personal/portfolio/p11_2.jpg",
@@ -504,14 +500,13 @@ window.DESIGN_PROJECTS = {
               "zh": "改造前：植物长得很密，几乎看不出路"
             },
             {
-              "src": "assets/personal/portfolio/p11_3.jpg",
+              "src": "assets/personal/portfolio/site-image13.jpg",
               "en": "During construction: the path set out with string lines, with paving bricks stacked on both sides",
               "zh": "施工中：放线定位，路砖堆在两侧等待铺设"
             }
           ]
         },
         {
-          "cols": 4,
           "items": [
             {
               "src": "assets/personal/portfolio/p11_4.jpg",
@@ -536,7 +531,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 2,
           "items": [
             {
               "src": "assets/personal/portfolio/site-image14.jpg",
@@ -687,48 +681,40 @@ window.DESIGN_PROJECTS = {
       },
       "rows": [
         {
-          "cols": 1,
           "items": [
             {
               "src": "assets/personal/portfolio/p09_2.jpg",
               "en": "Design workshop, November 1, 2023. The children’s plans included a swing, a tree house and a play kitchen.",
               "zh": "设计工作坊，2023 年 11 月 1 日。孩子们的方案里有秋千、树屋和小厨房。"
-            }
-          ]
-        },
-        {
-          "cols": 2,
-          "items": [
+            },
             {
               "src": "assets/personal/portfolio/p09_3.jpg",
               "en": "A wall painted by teachers and children",
               "zh": "老师和孩子一起画的墙面"
-            },
+            }
+          ]
+        },
+        {
+          "items": [
             {
               "src": "assets/personal/kindergarten/1.jpg",
               "en": "A sensory path of wood chips and bark",
               "zh": "用木片和树皮铺的感统步道"
-            }
-          ]
-        },
-        {
-          "cols": 2,
-          "items": [
+            },
             {
               "src": "assets/personal/portfolio/p09_5.jpg",
               "en": "An outdoor classroom under the pergola, with tools stored on the wall",
               "zh": "廊架下的户外课堂，工具收在墙上"
-            },
-            {
-              "src": "assets/personal/portfolio/p09_6.jpg",
-              "en": "Planters built to children’s height, next to the swing",
-              "zh": "按孩子身高做的花箱，旁边是秋千"
             }
           ]
         },
         {
-          "cols": 1,
           "items": [
+            {
+              "src": "assets/personal/portfolio/p09_6.jpg",
+              "en": "Planters built to children’s height, next to the swing",
+              "zh": "按孩子身高做的花箱，旁边是秋千"
+            },
             {
               "src": "assets/personal/portfolio/p27_1.jpg",
               "en": "",
@@ -737,7 +723,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 2,
           "items": [
             {
               "src": "assets/personal/kindergarten/4.jpg",
@@ -752,7 +737,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 1,
           "items": [
             {
               "src": "assets/personal/portfolio/p28_2.jpg",
@@ -818,7 +802,6 @@ window.DESIGN_PROJECTS = {
       },
       "rows": [
         {
-          "cols": 1,
           "items": [
             {
               "src": "assets/personal/portfolio/p18_2.jpg",
@@ -828,7 +811,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 1,
           "items": [
             {
               "src": "assets/personal/portfolio/p19_1.jpg",
@@ -838,7 +820,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 1,
           "items": [
             {
               "src": "assets/personal/portfolio/p19_3.jpg",
@@ -848,7 +829,6 @@ window.DESIGN_PROJECTS = {
           ]
         },
         {
-          "cols": 2,
           "items": [
             {
               "src": "assets/personal/portfolio/p19_2.jpg",
@@ -886,3 +866,5 @@ window.DESIGN_LOG = [
   "ninghai",
   "kindergarten"
 ];
+// Pixel sizes of the images above: rows use them to keep every picture uncropped and level with its neighbours.
+window.DESIGN_SIZES = {"assets/personal/bijie/1.webp": [1800, 1207], "assets/personal/bijie/10.webp": [1202, 1800], "assets/personal/bijie/11.webp": [1800, 1202], "assets/personal/bijie/12.webp": [1207, 1800], "assets/personal/bijie/13.webp": [1800, 1172], "assets/personal/bijie/14.webp": [1202, 1800], "assets/personal/bijie/15.webp": [1202, 1800], "assets/personal/bijie/16.webp": [1800, 1201], "assets/personal/bijie/17.webp": [1202, 1800], "assets/personal/bijie/18.webp": [1800, 1202], "assets/personal/bijie/19.webp": [1202, 1800], "assets/personal/bijie/2.webp": [1202, 1800], "assets/personal/bijie/20.webp": [1800, 1201], "assets/personal/bijie/21.webp": [1202, 1800], "assets/personal/bijie/22.webp": [1202, 1800], "assets/personal/bijie/23.webp": [1800, 1207], "assets/personal/bijie/24.webp": [1800, 1202], "assets/personal/bijie/25.webp": [1202, 1800], "assets/personal/bijie/3.webp": [1800, 1202], "assets/personal/bijie/4.webp": [1202, 1800], "assets/personal/bijie/5.webp": [1800, 1202], "assets/personal/bijie/6.webp": [1800, 1202], "assets/personal/bijie/7.webp": [1202, 1800], "assets/personal/bijie/8.webp": [1202, 1800], "assets/personal/bijie/9.webp": [1202, 1800], "assets/personal/kindergarten/1.jpg": [1280, 853], "assets/personal/kindergarten/4.jpg": [1280, 853], "assets/personal/kindergarten/5.jpg": [1280, 853], "assets/personal/kindergarten/6.jpg": [1280, 853], "assets/personal/ninghai/1.jpg": [1441, 1080], "assets/personal/ninghai/2.jpg": [1441, 1080], "assets/personal/ninghai/3.jpg": [1441, 1080], "assets/personal/plaza/1.jpg": [1620, 1080], "assets/personal/plaza/2.jpg": [1620, 1080], "assets/personal/portfolio/p07_1.jpg": [2000, 1179], "assets/personal/portfolio/p07_2.jpg": [1800, 1350], "assets/personal/portfolio/p07_3.jpg": [1800, 955], "assets/personal/portfolio/p07_4.jpg": [1280, 669], "assets/personal/portfolio/p07_5.jpg": [1800, 1350], "assets/personal/portfolio/p09_2.jpg": [1626, 1080], "assets/personal/portfolio/p09_3.jpg": [1001, 720], "assets/personal/portfolio/p09_5.jpg": [1001, 720], "assets/personal/portfolio/p09_6.jpg": [1001, 720], "assets/personal/portfolio/p11_1.jpg": [1800, 847], "assets/personal/portfolio/p11_2.jpg": [918, 928], "assets/personal/portfolio/p11_4.jpg": [622, 622], "assets/personal/portfolio/p11_5.jpg": [580, 580], "assets/personal/portfolio/p11_6.jpg": [847, 847], "assets/personal/portfolio/p11_7.jpg": [806, 806], "assets/personal/portfolio/p13_1.jpg": [1320, 806], "assets/personal/portfolio/p13_2.jpg": [2000, 1475], "assets/personal/portfolio/p13_3.jpg": [1086, 754], "assets/personal/portfolio/p13_4.jpg": [1275, 851], "assets/personal/portfolio/p14_1.jpg": [1286, 1800], "assets/personal/portfolio/p15_1.jpg": [1226, 1666], "assets/personal/portfolio/p15_2.jpg": [744, 530], "assets/personal/portfolio/p15_3.jpg": [744, 526], "assets/personal/portfolio/p15_5.jpg": [1620, 762], "assets/personal/portfolio/p18_1.jpg": [1284, 699], "assets/personal/portfolio/p18_2.jpg": [1800, 773], "assets/personal/portfolio/p19_1.jpg": [1635, 962], "assets/personal/portfolio/p19_2.jpg": [1800, 1350], "assets/personal/portfolio/p19_3.jpg": [2000, 1207], "assets/personal/portfolio/p19_4.jpg": [1284, 699], "assets/personal/portfolio/p26_1.jpg": [1080, 1395], "assets/personal/portfolio/p27_1.jpg": [1080, 663], "assets/personal/portfolio/p28_2.jpg": [1080, 465], "assets/personal/portfolio/p29_1.jpg": [1280, 1653], "assets/personal/portfolio/site-image10.jpg": [659, 439], "assets/personal/portfolio/site-image11.jpg": [1267, 845], "assets/personal/portfolio/site-image12.jpg": [1800, 1012], "assets/personal/portfolio/site-image13.jpg": [1800, 1071], "assets/personal/portfolio/site-image14.jpg": [1600, 971], "assets/personal/portfolio/site-image15.jpg": [1600, 1108], "assets/personal/portfolio/site-image7.jpg": [924, 693], "assets/personal/portfolio/site-image8.jpg": [1080, 816], "assets/personal/portfolio/site-image9.jpg": [1080, 717], "assets/ppt-all/ppt/media/image16.png": [1936, 1404], "assets/ppt-all/ppt/media/image17.png": [464, 310], "assets/ppt-all/ppt/media/image18.png": [457, 296], "assets/ppt-all/ppt/media/image19.png": [499, 278], "assets/ppt-all/ppt/media/image20.png": [553, 353], "assets/ppt-all/ppt/media/image21.png": [553, 357], "assets/ppt-all/ppt/media/image22.png": [554, 408], "assets/ppt-all/ppt/media/image4.jpeg": [1080, 606], "assets/ppt-all/ppt/media/image5.png": [2150, 1212], "assets/ppt-all/ppt/media/image6.png": [1590, 940]};

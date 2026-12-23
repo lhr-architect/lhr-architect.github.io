@@ -1,46 +1,42 @@
 #page-content { gap: 28px; }
-.design-story { max-width: 1050px; }
 .design-story video { display: block; width: 100%; height: auto; }
-.design-gallery { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 36px 28px; align-items: start; }
-.design-gallery img { max-height: 680px; object-fit: contain; object-position: left; }
 .design-reflection p + p { margin-top: 24px; }
 .design-all-photos { margin-top: 32px; }
 .design-all-photos .design-gallery { margin-top: 28px; }
-@media(max-width:760px) { .design-gallery { grid-template-columns: 1fr; gap: 28px; } }
 /* Portrait and landscape videos keep their proportions inside a project page. */
 .design-story .story-video video { width: auto; max-width: 100%; max-height: 80vh; }
 
-/* Portfolio projects: opening image, title beside the facts, text, then image rows. */
-.portfolio-story { max-width: 1050px; display: grid; gap: 56px; }
+/* Project pages share the page width, one type scale (title, 21px heading, 16px text, 12px notes) and one image rule:
+   pictures are shown whole; pictures in a row have the same height and their widths follow their own proportions. */
+.portfolio-story { display: grid; gap: 56px; }
 .portfolio-story figure { margin: 0; }
 .portfolio-story img { display: block; width: 100%; height: auto; }
-.portfolio-story figcaption { margin-top: 10px; color: #666; font-size: 12px; line-height: 1.6; }
-.story-hero img { max-height: 82vh; object-fit: cover; }
+.portfolio-story figcaption { margin-top: 12px; color: #666; font-size: 12px; line-height: 1.6; }
 .story-head { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 16px 40px; align-items: end; margin-bottom: -28px; }
-.story-head h1 { font-size: clamp(30px,3.2vw,44px); font-weight: 500; line-height: 1.2; letter-spacing: -.03em; margin: 10px 0 0; }
-.story-facts { margin: 0; text-align: right; font-size: 13px; line-height: 1.7; color: #666; }
+.story-head h1 { font-size: clamp(34px,3.5vw,48px); font-weight: 500; line-height: 1.2; letter-spacing: -.035em; margin: 10px 0 0; }
+.story-facts { margin: 0 0 6px; text-align: right; font-size: 12px; line-height: 1.7; color: #666; }
 .story-text { max-width: 760px; }
-.story-text p { font-size: 16px; line-height: 1.9; color: #333; margin: 0; }
-.story-text p + p { margin-top: 18px; }
-.story-reflection p { color: #111; font-size: 18px; }
-.story-text .story-links { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; }
+.story-text p, .story-more .article-prose p, .story-more .article-prose .article-lead { font-size: 16px; line-height: 1.95; color: #444; margin: 0; }
+.story-text p + p { margin-top: 16px; }
+.story-text .story-links { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 12px; }
 .story-links a { text-decoration: underline; text-underline-offset: 4px; }
-.story-row { display: grid; gap: 28px; align-items: start; }
-.story-cols-2 { grid-template-columns: repeat(2,minmax(0,1fr)); }
-.story-cols-3 { grid-template-columns: repeat(3,minmax(0,1fr)); }
-.story-cols-4 { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 20px; }
-.story-cols-plan { grid-template-columns: minmax(0,2fr) minmax(0,1fr); }
-.story-cols-plan figure:first-child { grid-row: 1 / span 3; }
-.story-row + .story-row { margin-top: -24px; }
+.story-row, .design-gallery { display: flex; gap: 28px; align-items: flex-start; }
+.story-row figure { flex: var(--ratio) 1 0; min-width: 0; }
+.story-row + .story-row { margin-top: -28px; }
+.design-gallery { flex-wrap: wrap; }
+.design-gallery figure { flex: var(--ratio) 1 calc(var(--ratio) * 300px); min-width: 0; max-width: calc(var(--ratio) * 560px); }
+.story-more .article-prose p + p { margin-top: 16px; }
 .story-more { margin-top: 56px; }
+.story-more .prototype-link a { font-size: 16px; }
+.story-more .article-prose .media-note { margin-top: 12px; font-size: 12px; line-height: 1.6; color: #666; }
+.story-more .screen-gallery { max-width: none; }
 @media(max-width:760px) {
  .portfolio-story { gap: 36px; }
  .story-head { grid-template-columns: 1fr; margin-bottom: -12px; }
  .story-facts { text-align: left; }
- .story-text p { font-size: 15px; }
- .story-reflection p { font-size: 16px; }
- .story-cols-2, .story-cols-3, .story-cols-plan { grid-template-columns: 1fr; }
- .story-cols-plan figure:first-child { grid-row: auto; }
- .story-cols-4 { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+ .story-text p, .story-more .article-prose p, .story-more .article-prose .article-lead { font-size: 15px; line-height: 1.9; }
+ .story-row { flex-direction: column; gap: 24px; }
+ .story-row figure, .design-gallery figure { flex: none; width: 100%; max-width: none; }
+ .story-count-4 { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
  .story-row + .story-row { margin-top: -12px; }
 }
