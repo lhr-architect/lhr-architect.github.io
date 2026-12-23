@@ -88,7 +88,11 @@
   function thought(d,slug) {
     const x = d.thoughts.find(x=>x[0]===slug);
     if (!x) return thoughts(d);
-    return `${pageHeader(x[1],x[2],['thoughts.html',d.backThoughts])}<article class="article-prose">${proseSections(x[3])}</article>`;
+    return `${pageHeader(x[1],x[2],['thoughts.html',d.backThoughts])}${x[4]?coDesign(x[4]):''}<article class="article-prose">${x[3].map(y=>`<section><h2>${e(y[0])}</h2>${y[1].split('\n\n').map(p=>`<p>${e(p)}</p>`).join('')}</section>`).join('')}</article>`;
+  }
+  // The co-design cycle from the portfolio: community roles outside the circle, my role inside it.
+  function coDesign(c) {
+    return `<figure class="codesign"><div class="codesign-grid">${c.nodes.map((n,i)=>`<div class="codesign-node codesign-${i}"><div class="codesign-out"><h3>${e(n[1])}</h3><p>${e(n[2])}</p></div><span class="codesign-dot">${e(n[0])}</span><p class="codesign-in">${e(n[3])}</p></div>`).join('')}<strong class="codesign-core">${e(c.core)}</strong></div><figcaption><span class="codesign-note-wide">${e(c.note)}</span><span class="codesign-note-small">${e(c.noteSmall)}</span></figcaption></figure>`;
   }
   function more(d) {
     const links=['design.html','games.html','water.html','thoughts.html'];
@@ -117,27 +121,40 @@
     return `<div>${pageHeader(m.title,m.summary,gamesBack())}</div><div class="personal-story"><article class="article-prose"><p class="article-lead">${e(m.lead)}</p></article>${video}<article class="article-prose">${proseSections(m.sections)}</article></div>`;
   }
   function parkugo(d) {
-    const m = d.gameMedia;
-    return `<div>${pageHeader(d.gamesSections[0][0],m.intro,gamesBack())}</div><div class="personal-story"><div class="story-intro article-prose"><p class="article-lead">${e(d.gamesSections[0][1])}</p><div class="prototype-link"><a href="assets/parkugo-demo/index.html">${e(m.demo)}</a><p class="media-note">${e(m.note)}</p></div></div><section class="story-video"><h2>${e(m.video.title)}</h2><figure><video controls playsinline preload="none" poster="${e(m.video.poster)}"><source src="${e(m.video.src)}" type="video/mp4"></video><figcaption>${e(m.video.caption)}</figcaption></figure></section><section class="game-screens"><h2>${e(m.screenTitle)}</h2><div class="screen-gallery">${['home','roles','battle'].map((name,i)=>`<figure><a href="assets/personal/games/parkugo-${name}.webp" target="_blank" rel="noopener" aria-label="${e(m.screens[i])}"><img src="assets/personal/games/parkugo-${name}.webp" width="430" height="900" alt="${e(m.screens[i])}" loading="lazy"></a><figcaption>${e(m.screens[i])}</figcaption></figure>`).join('')}</div></section><article class="article-prose">${proseSections(d.gamesSections.slice(1,4))}</article></div>`;
+    const m = d.gameMedia, story = window.DESIGN_PROJECTS.parkugo.story;
+    return `${storyView(story,gamesBack())}<div class="personal-story story-more"><div class="story-intro article-prose"><p>${e(d.gamesSections[0][1])}</p><div class="prototype-link"><a href="assets/parkugo-demo/index.html">${e(m.demo)}</a><p class="media-note">${e(m.note)}</p></div></div><section class="story-video"><h2>${e(m.video.title)}</h2><figure><video controls playsinline preload="none" poster="${e(m.video.poster)}"><source src="${e(m.video.src)}" type="video/mp4"></video><figcaption>${e(m.video.caption)}</figcaption></figure></section><section class="game-screens"><h2>${e(m.screenTitle)}</h2><div class="screen-gallery">${['home','roles','battle'].map((name,i)=>`<figure><a href="assets/personal/games/parkugo-${name}.webp" target="_blank" rel="noopener" aria-label="${e(m.screens[i])}"><img src="assets/personal/games/parkugo-${name}.webp" width="430" height="900" alt="${e(m.screens[i])}" loading="lazy"></a><figcaption>${e(m.screens[i])}</figcaption></figure>`).join('')}</div></section><article class="article-prose">${proseSections(d.gamesSections.slice(1,4))}</article></div>`;
   }
   function water(d) {
     const m = d.waterMedia;
     const picture = (name,i) => `<figure><img src="assets/personal/uwr/${name}.webp" width="${i===0?1800:i===1?1178:1350}" height="${i===0?1350:i===1?884:1800}" alt="${e(m.captions[i])}" loading="lazy"><figcaption>${e(m.captions[i])}</figcaption></figure>`;
     return `${pageHeader(d.more[2][0],lang==='en'?'Swimming & underwater rugby.':'游泳与水下橄榄球。',['more.html',d.backMore])}<div class="personal-story water-story">${picture('uwr',0)}<article class="article-prose">${proseSections(d.waterSections)}</article><div class="water-photo-pair">${picture('uwr3',2)}${picture('uwr4',3)}</div>${picture('uwr2',1)}<section class="water-video"><h2>${e(m.videoTitle)}</h2><figure><video controls playsinline preload="none" poster="assets/personal/uwr/video-poster.jpg" aria-label="${e(m.videoCaption)}"><source src="assets/personal/uwr/underwater-rugby.mp4" type="video/mp4"></video><figcaption>${e(m.videoCaption)}</figcaption></figure></section></div>`;
   }
+  // A portfolio project (DESIGN_PROJECTS[slug].story): opening image, title beside its facts, text, then rows of
+  // process images and drawings, and the reflection. The order follows the pages of the design portfolio.
+  const storyImage = (src,caption,alt,eager) => `<figure><a href="${e(src)}"><img src="${e(src)}" alt="${e(caption||alt)}"${eager?'':' loading="lazy"'}></a>${caption?`<figcaption>${e(caption)}</figcaption>`:''}</figure>`;
+  function storyView(s,back) {
+    const name = s.name[lang];
+    const paras = list => list.map(p=>`<p>${e(p)}</p>`).join('');
+    const rows = s.rows.map(r=>`${r.text?`<div class="story-text"><p>${e(r.text[lang])}</p></div>`:''}<div class="story-row story-cols-${r.cols}">${r.items.map(x=>storyImage(x.src,x[lang],name)).join('')}</div>`).join('');
+    const links = s.links?.length ? `<p class="story-links">${s.links.map(x=>`<a href="${e(x.url)}" target="_blank" rel="noopener">${e(x[lang])} ↗</a>`).join('')}</p>` : '';
+    return `<a class="back-link" href="${back[0]}">${e(back[1])}</a><article class="portfolio-story"><div class="story-hero">${storyImage(s.hero.src,s.hero[lang],name,true)}</div><header class="story-head"><div><p class="meta">${e(name)}</p><h1>${e(s.title[lang])}</h1></div><p class="story-facts">${s.meta[lang].map(e).join('<br>')}</p></header><div class="story-text">${paras(s.body[lang])}${links}</div>${rows}${s.reflection[lang].length?`<div class="story-text story-reflection">${paras(s.reflection[lang])}</div>`:''}</article>`;
+  }
+  const designBack = slug => [`design.html#${slug}`,lang==='en'?'← Architecture projects':'← 建筑设计项目'];
   function designProject(slug) {
+    const story=window.DESIGN_PROJECTS[slug].story;
+    if(story && slug!=='bijie') return storyView(story,designBack(slug));
     const m=window.DESIGN_PROJECTS[slug][lang];
     const image=(id,caption,folder='bijie',ext='webp')=>`<figure><a href="assets/personal/${folder}/${id}.${ext}"><img src="assets/personal/${folder}/${id}.${ext}" alt="${e(caption)}" loading="lazy"></a><figcaption>${e(caption)}</figcaption></figure>`;
-    const header=`<div>${pageHeader(m.title,m.intro,[slug==='commonground'?'games.html':`design.html#${slug}`,slug==='commonground'?gamesBack()[1]:(lang==='en'?'← Architecture projects':'← 建筑设计项目')])}</div>`;
+    const header=story?'':`<div>${pageHeader(m.title,m.intro,[slug==='commonground'?'games.html':`design.html#${slug}`,slug==='commonground'?gamesBack()[1]:(lang==='en'?'← Architecture projects':'← 建筑设计项目')])}</div>`;
     if(slug==='commonground') return `${header}<div class="personal-story design-story"><section><h2>${e(m.videoTitle)}</h2><figure><video controls playsinline preload="none" poster="assets/personal/commonground/poster.jpg"><source src="assets/personal/commonground/preview.mp4" type="video/mp4"></video><figcaption>${e(m.videoCaption)}</figcaption></figure><div class="prototype-link"><a href="assets/commonground-demo/index.html">${e(m.demo)}</a><p class="media-note">${e(m.note)}</p></div></section><article class="article-prose">${proseSections(m.sections)}</article></div>`;
-    if(slug!=='bijie'){
+    if(!story){
       const project=window.DESIGN_PROJECTS[slug], v=project.video;
       const video=v?`<section class="story-video"><h2>${e(m.videoTitle)}</h2><figure><video controls playsinline preload="none" poster="${e(v.poster)}"><source src="${e(v.src)}" type="video/mp4"></video><figcaption>${e(m.videoCaption)}</figcaption></figure></section>`:'';
       const photos=project.images.map((x,i)=>{const caption=x[lang]||'';return `<figure><a href="${e(x.src)}"><img src="${e(x.src)}" alt="${e(caption||`${m.title} · ${lang==='en'?'photo':'照片'} ${i+1}`)}" loading="lazy"></a>${caption?`<figcaption>${e(caption)}</figcaption>`:''}</figure>`;}).join('');
       return `${header}<div class="personal-story design-story">${video}<section><div class="design-gallery">${photos}</div></section></div>`;
     }
-    const ids=[1,2,7,19,17,15];
-    return `${header}<div class="personal-story design-story">${image(23,m.caption)}<article class="article-prose">${proseSections(m.sections)}</article><section><h2>${e(m.galleryTitle)}</h2><div class="design-gallery">${ids.map((id,i)=>image(id,m.galleryCaptions[i])).join('')}</div><details class="design-all-photos"><summary>${e(m.all)}</summary><div class="design-gallery">${Array.from({length:25},(_,i)=>image(i+1,lang==='en'?`Bijie house · photograph ${i+1}`:`毕节住宅 · 照片 ${i+1}`)).join('')}</div></details></section><article class="article-prose design-reflection"><section><h2>${e(m.reflectionTitle)}</h2>${m.reflection.map((p,i)=>`<p${i===0?' class="article-lead"':''}>${e(p)}</p>`).join('')}</section></article><section><h2>${e(m.drawings)}</h2><div class="design-gallery">${[1,2,3].map(id=>`<figure><a href="assets/ppt-all/ppt/media/image${id}.jpeg"><img src="assets/ppt-all/ppt/media/image${id}.jpeg" alt="${lang==='en'?'Original architectural study':'原有建筑方案图'} ${id}" loading="lazy"></a></figure>`).join('')}</div></section></div>`;
+    // Bijie: the portfolio pages, then the original essay and the full set of photographs.
+    return `${storyView(story,designBack(slug))}<div class="personal-story design-story story-more"><article class="article-prose design-reflection"><section><h2>${e(m.reflectionTitle)}</h2>${m.reflection.map((p,i)=>`<p${i===0?' class="article-lead"':''}>${e(p)}</p>`).join('')}</section></article><details class="design-all-photos"><summary>${e(m.all)}</summary><div class="design-gallery">${Array.from({length:25},(_,i)=>image(i+1,lang==='en'?`Bijie house · photograph ${i+1}`:`毕节住宅 · 照片 ${i+1}`)).join('')}</div></details></div>`;
   }
   function cv(d) {
     document.title=`${d.cvTitle} | ${lang==='en'?'Haoran Liu':'刘浩然'}`;

@@ -206,6 +206,56 @@ window.PROFILE = {
     ],
     "thoughts": [
       [
+        "place",
+        "When Does a Space Become a Place?",
+        "How spaces become places, and how people find one another and a sense of belonging within them.",
+        [
+          [
+            "Co-design: Belonging comes from taking part",
+            "Everyday routines give each place its character.\n\nWhen people help design and build the spaces they use, they can take pride in what they create together."
+          ],
+          [
+            "Making a place together",
+            "I believe that a sense of belonging often grows from what we contribute.\n\nOver the years, through my design and community work, I have sought to involve more people in imagining, building, using, and managing shared spaces, giving them the opportunity to shape the environments in which they live.\n\nI have seen people share their hopes for a small patch of land and strangers grow familiar with one another through working together. These experiences have taught me that the very process of making a place together can foster meaningful connections between people."
+          ],
+          [
+            "Through everyday life and over time",
+            "Over time, I have also come to realize that taking part in building a space is only one of many ways to develop a relationship with it. Someone who has never been involved in its design may gradually grow attached to it simply by passing through every day and encountering familiar faces.\n\nAs a designer, I can create opportunities for people to meet and participate. What a space ultimately becomes, however, unfolds through everyday life and over time.\n\nI remain curious about how spaces become places, and increasingly, about how people find one another and a sense of belonging within them."
+          ]
+        ],
+        {
+          "core": "Belonging",
+          "note": "My role is inside the circle. Community members’ roles are outside.",
+        "noteSmall": "Lines marked → are my role. The rest is the community’s.",
+          "nodes": [
+            [
+              "Voice",
+              "Set priorities",
+              "Share needs and ideas. Decide together what matters most.",
+              "Interview residents"
+            ],
+            [
+              "Make",
+              "Build together",
+              "Work on the design and take part in construction.",
+              "Lead design workshops"
+            ],
+            [
+              "Use",
+              "Share and connect",
+              "Get to know one another through shared spaces and everyday activities.",
+              "Design for interaction"
+            ],
+            [
+              "Manage",
+              "Share responsibility",
+              "Agree on how to use the space and share its upkeep.",
+              "Support local stewardship"
+            ]
+          ]
+        }
+      ],
+      [
         "cities",
         "Architecture & cities",
         "Moving from the experience of a place to the relationships of a city.",
@@ -608,6 +658,56 @@ window.PROFILE = {
       "villages"
     ],
     "thoughts": [
+      [
+        "place",
+        "空间何时成为地方？",
+        "空间怎样成为地方，人又怎样在其中找到彼此和归属感。",
+        [
+          [
+            "共同设计：归属感来自参与",
+            "日复一日的生活，让每个地方有了自己的样子。\n\n当人们参与设计和建造自己使用的空间，就能为一起做出来的东西感到自豪。"
+          ],
+          [
+            "一起营造一个地方",
+            "我相信，归属感往往来自我们的付出。\n\n这些年，在设计和社区工作中，我一直希望让更多人参与到共享空间的想象、建造、使用和管理中，让他们有机会塑造自己生活的环境。\n\n我见过人们说出对一小块地的期待，也见过陌生人在一起干活的过程中慢慢熟悉起来。这些经历让我明白，一起营造一个地方，这个过程本身就能让人与人之间建立有意义的联系。"
+          ],
+          [
+            "在日常生活和时间里",
+            "后来我也渐渐意识到，参与建造只是人与空间建立关系的许多方式之一。一个从未参与过设计的人，也可能只是因为每天路过、遇见熟悉的面孔，就慢慢对这里有了感情。\n\n作为设计师，我可以为人们创造相遇和参与的机会。但一个空间最终会成为什么，要在日常生活中、随着时间慢慢展开。\n\n我始终好奇空间怎样成为地方，也越来越好奇，人怎样在其中找到彼此，找到归属感。"
+          ]
+        ],
+        {
+          "core": "归属感",
+          "note": "圆圈内是我的角色，圆圈外是社区成员的角色。",
+        "noteSmall": "标 → 的是我的角色，其余是社区成员的角色。",
+          "nodes": [
+            [
+              "表达",
+              "商量先做什么",
+              "说出需求和想法，一起决定什么最重要。",
+              "访谈居民"
+            ],
+            [
+              "建造",
+              "一起建造",
+              "参与设计，也参与施工。",
+              "带领设计工作坊"
+            ],
+            [
+              "使用",
+              "分享与联系",
+              "在共享空间和日常活动中彼此认识。",
+              "设计便于交流的空间"
+            ],
+            [
+              "管理",
+              "共担责任",
+              "商定空间怎么用，一起分担日常维护。",
+              "支持居民自己照料"
+            ]
+          ]
+        }
+      ],
       [
         "cities",
         "对于建筑与城市",

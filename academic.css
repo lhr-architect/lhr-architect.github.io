@@ -355,3 +355,47 @@ summary:focus-visible { outline: 2px solid #111; outline-offset: 4px; }
 .research-figure img { display: block; width: 100%; height: auto; }
 .research-figure figcaption { margin-top: 10px; font-size: 13px; color: #777; }
 .about-lead { color: #111; font-weight: 600; }
+
+/* Thoughts: the co-design cycle. */
+.codesign { margin: 0 0 56px; max-width: 760px; }
+.codesign-grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 64px 200px; padding: 8px 0; }
+.codesign-grid::before { content: ""; position: absolute; left: 50%; top: 50%; width: 270px; height: 270px; transform: translate(-50%,-50%); border: 1px solid #111; border-radius: 50%; }
+.codesign-node { position: relative; min-height: 130px; }
+.codesign-out h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
+.codesign-out p { margin: 0; font-size: 13px; line-height: 1.7; color: #555; }
+.codesign-0 .codesign-out, .codesign-3 .codesign-out { text-align: right; padding-right: 42px; }
+.codesign-1 .codesign-out, .codesign-2 .codesign-out { padding-left: 42px; }
+.codesign-2 { order: 4; } .codesign-3 { order: 3; }
+.codesign-dot { position: absolute; z-index: 1; width: 64px; height: 64px; border-radius: 50%; border: 1px solid #111; background: #fff; display: grid; place-items: center; font-size: 13px; font-weight: 600; }
+.codesign-in { position: absolute; z-index: 1; width: 84px; margin: 0; font-size: 12px; line-height: 1.4; text-align: center; color: #111; }
+.codesign-0 .codesign-dot, .codesign-3 .codesign-dot { right: -36px; }
+.codesign-1 .codesign-dot, .codesign-2 .codesign-dot { left: -36px; }
+.codesign-0 .codesign-dot, .codesign-1 .codesign-dot { top: 6px; }
+.codesign-2 .codesign-dot, .codesign-3 .codesign-dot { bottom: 6px; }
+.codesign-0 .codesign-in, .codesign-3 .codesign-in { right: -98px; }
+.codesign-1 .codesign-in, .codesign-2 .codesign-in { left: -98px; }
+.codesign-0 .codesign-in, .codesign-1 .codesign-in { top: 76px; }
+.codesign-2 .codesign-in, .codesign-3 .codesign-in { bottom: 76px; }
+.codesign-core { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); font-size: 20px; }
+.codesign figcaption { margin-top: 20px; font-size: 12px; color: #666; }
+@media(max-width:760px) {
+ .codesign-grid { grid-template-columns: 1fr; gap: 24px; }
+ .codesign-grid::before { display: none; }
+ .codesign-core { position: static; transform: none; order: -1; }
+ .codesign-node { min-height: 0; display: grid; grid-template-columns: 64px 1fr; gap: 6px 18px; }
+ .codesign-2 { order: 3; } .codesign-3 { order: 4; }
+ .codesign-node .codesign-dot, .codesign-node .codesign-in { position: static; }
+ .codesign-node .codesign-dot { grid-row: 1 / 3; }
+ .codesign-node .codesign-out, .codesign-node .codesign-in { grid-column: 2; text-align: left; padding: 0; width: auto; }
+}
+.article-prose section p + p { margin-top: 16px; }
+.codesign-in { width: 74px; }
+.codesign-0 .codesign-in, .codesign-3 .codesign-in { right: -93px; }
+.codesign-1 .codesign-in, .codesign-2 .codesign-in { left: -93px; }
+.codesign-note-small { display: none; }
+@media(max-width:760px) {
+ .codesign-in::before { content: "→ "; }
+ .codesign-note-wide { display: none; }
+ .codesign-note-small { display: inline; }
+}
+.codesign-in { text-wrap: balance; }

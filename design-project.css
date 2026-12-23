@@ -9,3 +9,38 @@
 @media(max-width:760px) { .design-gallery { grid-template-columns: 1fr; gap: 28px; } }
 /* Portrait and landscape videos keep their proportions inside a project page. */
 .design-story .story-video video { width: auto; max-width: 100%; max-height: 80vh; }
+
+/* Portfolio projects: opening image, title beside the facts, text, then image rows. */
+.portfolio-story { max-width: 1050px; display: grid; gap: 56px; }
+.portfolio-story figure { margin: 0; }
+.portfolio-story img { display: block; width: 100%; height: auto; }
+.portfolio-story figcaption { margin-top: 10px; color: #666; font-size: 12px; line-height: 1.6; }
+.story-hero img { max-height: 82vh; object-fit: cover; }
+.story-head { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 16px 40px; align-items: end; margin-bottom: -28px; }
+.story-head h1 { font-size: clamp(30px,3.2vw,44px); font-weight: 500; line-height: 1.2; letter-spacing: -.03em; margin: 10px 0 0; }
+.story-facts { margin: 0; text-align: right; font-size: 13px; line-height: 1.7; color: #666; }
+.story-text { max-width: 760px; }
+.story-text p { font-size: 16px; line-height: 1.9; color: #333; margin: 0; }
+.story-text p + p { margin-top: 18px; }
+.story-reflection p { color: #111; font-size: 18px; }
+.story-text .story-links { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; }
+.story-links a { text-decoration: underline; text-underline-offset: 4px; }
+.story-row { display: grid; gap: 28px; align-items: start; }
+.story-cols-2 { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.story-cols-3 { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.story-cols-4 { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 20px; }
+.story-cols-plan { grid-template-columns: minmax(0,2fr) minmax(0,1fr); }
+.story-cols-plan figure:first-child { grid-row: 1 / span 3; }
+.story-row + .story-row { margin-top: -24px; }
+.story-more { margin-top: 56px; }
+@media(max-width:760px) {
+ .portfolio-story { gap: 36px; }
+ .story-head { grid-template-columns: 1fr; margin-bottom: -12px; }
+ .story-facts { text-align: left; }
+ .story-text p { font-size: 15px; }
+ .story-reflection p { font-size: 16px; }
+ .story-cols-2, .story-cols-3, .story-cols-plan { grid-template-columns: 1fr; }
+ .story-cols-plan figure:first-child { grid-row: auto; }
+ .story-cols-4 { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+ .story-row + .story-row { margin-top: -12px; }
+}
